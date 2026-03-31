@@ -7,8 +7,8 @@ A simple and responsive **Weather App** built with **React.js** and **Tailwind C
 - 📍 Get current location weather  
 - 🕒 Shows local time in **dd-MMM, hh:mm AM/PM** format  
 - 🌡️ Displays temperature in Celsius  
-- ⛅ Shows weather condition with icons   
-
+- ⛅ Shows weather condition with icons
+- 🎨 Clean and modern UI 
 
 
 ## 🚀 Tech Stack
